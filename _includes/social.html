@@ -1,0 +1,7 @@
+<div class="social">
+  {% if site.email != "" %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
+  {% if site.github != "" %}<a href="https://github.com/{{ site.github }}">GitHub</a>{% endif %}
+  {% if site.linkedin != "" %}<a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>{% endif %}
+  {% if site.orcid != "" %}<a href="https://orcid.org/{{ site.orcid }}">ORCID</a>{% endif %}
+  {% if site.scholar != "" %}<a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>{% endif %}
+</div>
