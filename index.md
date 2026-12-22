@@ -5,7 +5,7 @@ subtitle: Postdoctoral Researcher, Max Planck Institute for Solar System Researc
 ---
 
 <div class="profile">
-  <div class="photo">Photo coming soon</div>
+  <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Yash Mandowara">
 </div>
 
 I'm a physicist and postdoctoral researcher at the [Max Planck Institute for Solar System Research](https://www.mps.mpg.de/) (MPS) in Göttingen, Germany. I work on large-scale data analysis, extracting weak signals from noisy data, and numerical simulation.
@@ -19,7 +19,7 @@ I did my Ph.D. in Physics at the University of Göttingen, carried out at MPS un
 <table class="news">
   <tr><td>Sept 2026</td><td>Started as a postdoctoral researcher at MPS Göttingen.</td></tr>
   <tr><td>Aug 2026</td><td>Completed my Ph.D. at the University of Göttingen, <em>magna cum laude</em>.</td></tr>
-  <tr><td>2026</td><td>Two papers on solar inertial modes accepted in Astronomy &amp; Astrophysics. See <a href="{{ '/publications/' | relative_url }}">publications</a>.</td></tr>
+  <tr><td>2026</td><td>Two papers on solar inertial modes published in Astronomy &amp; Astrophysics. See <a href="{{ '/publications/' | relative_url }}">publications</a>.</td></tr>
 </table>
 
 ## Contact
