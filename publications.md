@@ -42,3 +42,24 @@ permalink: /publications/
     <strong>Y. Mandowara</strong>, M.Sc. thesis, Ruprecht-Karls-Universität Heidelberg, 2021
   </li>
 </ul>
+
+## Talks and presentations
+
+<ul class="pubs">
+  <li>
+    <span class="ptitle">Solar inertial modes: observed mode shapes</span> <span class="tag">Invited</span><br>
+    Talk, <em>Low-Frequency Oscillations of the Sun and Stars</em> workshop, Berlin, Germany, Dec 2025
+  </li>
+  <li>
+    <span class="ptitle">Atypical eigenfunction of m = 3 Rossby mode</span><br>
+    Talk and conference proceedings, <em>SDO 2025 Science Workshop: A Gathering of the Helio-hive!</em>, Boulder, USA, Feb 2025
+  </li>
+  <li>
+    <span class="ptitle">Nonlinear behavior of global-scale Rossby waves?</span><br>
+    Talk, <em>6th International Conference on Mathematical and Numerical Aspects of Wave Propagation</em>, Berlin, Germany, July 2024
+  </li>
+  <li>
+    <span class="ptitle">Observational study of Reynolds stresses associated with solar inertial modes</span><br>
+    Talk (Aug 2023) and conference proceedings (Dec 2024), <em>IAU Symposium No. 365: Dynamics of Solar and Stellar Convection Zones and Atmospheres</em>, Yerevan, Armenia
+  </li>
+</ul>

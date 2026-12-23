@@ -20,6 +20,7 @@ I did my Ph.D. in Physics at the University of Göttingen, carried out at MPS un
   <tr><td>Sept 2026</td><td>Started as a postdoctoral researcher at MPS Göttingen.</td></tr>
   <tr><td>Aug 2026</td><td>Completed my Ph.D. at the University of Göttingen, <em>magna cum laude</em>.</td></tr>
   <tr><td>2026</td><td>Two papers on solar inertial modes published in Astronomy &amp; Astrophysics. See <a href="{{ '/publications/' | relative_url }}">publications</a>.</td></tr>
+  <tr><td>Dec 2025</td><td>Gave an invited talk on solar inertial modes at the <em>Low-Frequency Oscillations of the Sun and Stars</em> workshop in Berlin.</td></tr>
 </table>
 
 ## Contact
